@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elif ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(to bottom,#ffd6e7,#fff0f5);
+    text-align:center;
+    color:#5a0033;
+}
+
+/* HEADER */
+header{
+    background:#ff8fb1;
+    padding:30px 10px;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* HEART ANIMATION */
+.heart{
+    font-size:40px;
+    animation:beat 1s infinite;
+}
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+    100%{transform:scale(1);}
+}
+
+/* SECTION */
+section{
+    padding:30px 15px;
+}
+
+h2{
+    color:#cc0066;
+}
+
+/* TEXT */
+p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+    font-size:18px;
+}
+
+/* COUNTDOWN */
+.counter{
+    background:#ffe6f0;
+    padding:20px;
+    border-radius:15px;
+    font-size:22px;
+    margin:20px;
+}
+
+/* SLIDER */
+.slider{
+    overflow:hidden;
+    max-width:350px;
+    margin:auto;
+    border-radius:20px;
+}
+
+.slides{
+    display:flex;
+    width:100%;
+    animation:slide 12s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+@keyframes slide{
+    0%{transform:translateX(0);}
+    25%{transform:translateX(0);}
+    30%{transform:translateX(-100%);}
+    55%{transform:translateX(-100%);}
+    60%{transform:translateX(-200%);}
+    85%{transform:translateX(-200%);}
+    90%{transform:translateX(-300%);}
+    100%{transform:translateX(-300%);}
+}
+
+/* MUSIC */
+.music{
+    background:#ffe6f0;
+    padding:20px;
+    border-radius:20px;
+    display:inline-block;
+}
+
+/* FOOTER */
+footer{
+    background:#ff8fb1;
+    color:white;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    Elif ❤️
+    <div>Tanışma Tarihimiz: 11.02.2023</div>
+    <div class="heart">💗</div>
+</header>
+
+<section>
+<h2>Senin İçin</h2>
+<p>
+Hayatıma girdiğin günden beri her şey daha anlamlı oldu. 
+Gülüşün, sesin ve varlığın kalbimin en güzel köşesinde.
+</p>
+
+<p>
+Sen benim en güzel tesadüfüm, en huzurlu limanımsın.
+Her gün seni yeniden sevmek için bir sebep buluyorum.
+</p>
+</section>
+
+<section>
+<h2>Ne Kadar Zamandır Birlikteyiz ⏳</h2>
+<div class="counter" id="counter"></div>
+</section>
+
+<section>
+<h2>Anılarımız 📸</h2>
+
+<div class="slider">
+    <div class="slides">
+        <img src="resim1.jpg">
+        <img src="resim2.jpg">
+        <img src="resim3.jpg">
+        <img src="resim4.jpg">
+    </div>
+</div>
+
+</section>
+
+<section>
+<h2>Bizim Şarkımız 🎶</h2>
+<div class="music">
+    <p>Bu şarkı seni düşündüğüm her anda kalbimde çalıyor…</p>
+    <audio controls>
+        <source src="muzik.mp3" type="audio/mpeg">
+    </audio>
+</div>
+</section>
+
+<section>
+<h2>Sana Söylemek İstediklerim</h2>
+
+<p>
+Seninle her anım bir hatıra, her hatıram bir gülüş.
+Hayatımın en güzel hikâyesi sen oldun.
+</p>
+
+<p>
+Birlikte yaşlanmak, birlikte gülmek, birlikte hayal kurmak…
+Hepsini seninle istiyorum Elif.
+</p>
+
+<p style="font-size:22px;font-weight:bold;">
+Seni çok seviyorum ❤️
+</p>
+
+</section>
+
+<footer>
+Her şey seninle güzel… 💖
+</footer>
+
+<script>
+const startDate = new Date("2023-02-11");
+const today = new Date();
+
+const diffTime = today - startDate;
+const days = Math.floor(diffTime / (1000*60*60*24));
+
+document.getElementById("counter").innerHTML =
+days + " gündür birlikteyiz 💞";
+</script>
+
+</body>
+</html>
